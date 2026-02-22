@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ford.Rafy.JKT | Official Ford Sales Jakarta</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#0b0b0b;
+color:white;
+}
+header{
+background:black;
+padding:20px;
+text-align:center;
+border-bottom:1px solid #222;
+}
+header h1{
+margin:0;
+font-weight:600;
+letter-spacing:2px;
+}
+.hero{
+height:85vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:url('mustang.jpg') center/cover no-repeat;
+}
+.hero h2{
+font-size:42px;
+margin:0;
+background:rgba(0,0,0,0.6);
+padding:15px 25px;
+border-radius:10px;
+}
+.hero p{
+opacity:0.9;
+}
+.btn{
+margin-top:20px;
+padding:12px 28px;
+background:#0f62fe;
+border:none;
+border-radius:8px;
+color:white;
+font-size:16px;
+cursor:pointer;
+text-decoration:none;
+}
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+.section-title{
+text-align:center;
+font-size:28px;
+margin-bottom:40px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+.card{
+background:#111;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 0 15px rgba(0,0,0,0.6);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-8px) scale(1.01);
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+.card h3{
+padding:15px;
+margin:0;
+}
+.card p{
+padding:0 15px 15px;
+opacity:0.8;
+}
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid #222;
+opacity:0.7;
+}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px 20px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* Fade animation */
+.fade-in {
+opacity: 0;
+transform: translateY(20px);
+transition: all 0.8s ease;
+}
+.fade-in.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* Premium Navbar */
+nav {
+position: fixed;
+top: 0;
+width: 100%;
+padding: 15px 30px;
+background: rgba(0,0,0,0.3);
+
+transition: background 0.4s ease;
+z-index: 999;
+}
+nav.scrolled {
+background: #000;
+}
+nav h2 {
+margin: 0;
+font-size: 18px;
+}
+
+/* Loader */
+#loader {
+position: fixed;
+width: 100%;
+height: 100%;
+background: #000;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-size: 20px;
+z-index: 2000;
+}
+</style>
+</head>
+<body>
+
+<div id="loader">Loading...</div>
+
+<nav>
+<h2>Ford.Rafy.JKT</h2>
+</nav>
+
+<header class="fade-in">
+<p>Your Trusted Ford Sales Consultant Jakarta</p>
+</header>
+
+<div class="hero fade-in">
+<h2>Drive The Future With Ford 2025</h2>
+<p>Explore Ranger • Everest • Mustang Line Up</p>
+<a class="btn" href="https://wa.me/6289654737807">Consult Now</a>
+</div>
+
+<section>
+<h2 class="section-title fade-in">Ford 2025 Line Up</h2>
+<div class="grid">
+
+<div class="card fade-in">
+<!-- raptor3.jpg -->
+<img src="raptor3.jpg">
+<h3>Ford Ranger Raptor 3.0 V6</h3>
+<p>Ultimate off‑road performance powered by Twin‑Turbo V6 engine & FOX Suspension.</p>
+</div>
+
+<div class="card fade-in">
+<!-- raptor20.jpg -->
+<img src="raptor20.jpg">
+<h3>Ford Ranger Raptor 2.0 Bi‑Turbo</h3>
+<p>Raptor DNA with efficient Bi‑Turbo diesel engine and extreme off‑road capability.</p>
+</div>
+
+<div class="card fade-in">
+<!-- wildtrak.jpg -->
+<img src="wildtrak.jpg">
+<h3>Ford Ranger Wildtrak</h3>
+<p>Premium double cabin for daily drive & adventure with latest Ford technology.</p>
+</div>
+
+<div class="card fade-in">
+<!-- everest.jpg -->
+<img src="everest.jpg">
+<h3>Ford Everest Titanium</h3>
+<p>Premium family SUV offering maximum comfort and advanced safety features.</p>
+</div>
+
+<div class="card fade-in">
+<!-- mustang.jpg -->
+<img src="mustang.jpg">
+<h3>Ford Mustang EcoBoost 2025</h3>
+<p>Iconic American muscle car with aggressive design & modern technology.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title fade-in">Why Choose Ford.Rafy.JKT?</h2>
+<ul class="fade-in">
+<li>✔ Professional purchase consultation</li>
+<li>✔ Fleet & corporate support</li>
+<li>✔ Credit application & trade‑in assistance</li>
+<li>✔ Fast response & aftersales support</li>
+</ul>
+</section>
+
+<footer class="fade-in">
+<p>© 2026 Ford.Rafy.JKT — All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/6289654737807">Chat WhatsApp</a>
+
+<script>
+// Loader hide
+window.addEventListener('load', () => {
+setTimeout(()=>{
+document.getElementById('loader').style.display='none';
+},800);
+});
+
+// Navbar scroll effect
+window.addEventListener('scroll',()=>{
+const nav=document.querySelector('nav');
+nav.classList.toggle('scrolled',window.scrollY>50);
+});
+
+// SINGLE IntersectionObserver (FIXED BUG)
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+},{threshold:0.2});
+
+// Observe elements
+document.querySelectorAll('.fade-in').forEach(el=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
